@@ -69,7 +69,6 @@ function QuizResults(result: {result: number}) {
   return (
     <div style={{marginBottom: '30px', marginTop: '30px'}}>
       <h1>You are {result.result}% Cryptanalyst!</h1>
-      <a href="https://forms.gle/y5511AV5957LYdyX9">Please take the Experience Survey</a>
     </div>
   );
 }
